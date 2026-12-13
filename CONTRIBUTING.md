@@ -1,0 +1,2 @@
+# Ask a new builder to run it
+Start with the public repository linked in README.md. Read its prerequisites and try one example using dummy input. If a step is unclear, open a documentation issue with the step, what you expected, and the non-sensitive result. Do not include real passwords, access tokens, logs containing personal data, or confidential employer information. The projects are personal; no employer endorsement is implied.
